@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Rehan Mehhddi Abbas – Portfolio</title>
+<meta name="description" content="Portfolio of Rehan Mehhddi Abbas, second-year B.Tech CSE student building Python, SQL and web projects.">
+<style>
+:root{
+  color-scheme: light dark;
+  --bg:#eef2f1; --surface:#e2e9e7; --ink:#12302f; --muted:#4d6665; --line:#b9c7c4; --accent:#a4590a; 
+}
+@media (prefers-color-scheme: dark){
+  :root{ --bg:#101b1b; --surface:#172626; --ink:#e6efed; --muted:#9db4b1; --line:#2b4140; --accent:#f0b255;  }
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.65 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+main{max-width:46rem;margin:0 auto;padding:4rem 1.25rem 5rem}
+h1,h2,h3{font-family:"Iowan Old Style","Palatino Linotype",Georgia,serif;line-height:1.2;margin:0}
+h1{font-size:clamp(2.4rem,7vw,3.6rem);letter-spacing:-.02em}
+h2{font-size:1.5rem;margin-bottom:1rem}
+h3{font-size:1.2rem}
+section{margin-top:3.5rem}
+p{margin:.6rem 0}
+a{color:var(--accent);text-underline-offset:3px}
+a:focus-visible{outline:3px solid var(--accent);outline-offset:3px;border-radius:2px}
+.lede{font-size:1.2rem;max-width:36rem;color:var(--ink)}
+.links{display:flex;flex-wrap:wrap;gap:.4rem 1.4rem;margin-top:1.2rem;padding:0;list-style:none}
+.muted{color:var(--muted)}
+.feature{background:var(--surface);border-left:6px solid var(--accent);padding:1.6rem 1.5rem 1.4rem;border-radius:0 10px 10px 0}
+.feature h3{font-size:1.6rem}
+.feature ul,.other ul{padding-left:1.2rem;margin:.6rem 0}
+.feature li,.other li{margin:.3rem 0}
+.stack{font-size:.95rem;color:var(--muted);margin-top:.8rem}
+.other article{padding:1.4rem 0;border-top:1px solid var(--line)}
+.other article:last-child{border-bottom:1px solid var(--line)}
+dl{margin:0;display:grid;grid-template-columns:9rem 1fr;gap:.5rem 1rem}
+dt{font-weight:600}
+dd{margin:0}
+footer{margin-top:4rem;padding-top:1.2rem;border-top:1px solid var(--line);font-size:.9rem;color:var(--muted)}
+@media (max-width:34rem){dl{grid-template-columns:1fr}dt{margin-top:.6rem}}
+</style>
+</head>
+<body>
+<main>
+
+<header>
+  <h1>Rehan Mehhddi Abbas</h1>
+  <p class="lede">Second-year Computer Science student at Aditya University. I build Python and SQL projects, and I’m looking for internships, hackathons and team projects.</p>
+  <ul class="links">
+    <li><a href="https://github.com/Abbas-idk">GitHub</a></li>
+    <li><a href="https://linkedin.com/in/rehan-abbas-439435397">LinkedIn</a></li>
+    <li><a href="mailto:mehhddiabbas17@gmail.com">mehhddiabbas17@gmail.com</a></li>
+  </ul>
+</header>
+
+<section aria-labelledby="featured">
+  <h2 id="featured">Featured project</h2>
+  <article class="feature">
+    <h3>AI-Powered Student Study Assistant</h3>
+    <p>A web app that helps students study: paste your notes and get a summary, practice questions, a study plan, and answers to your doubts.</p>
+    <ul>
+      <li>Notes summarizer, question generator, study planner and doubt assistant in one Streamlit app.</li>
+      <li>Optional Groq API integration for AI-generated responses.</li>
+      <li>Code on GitHub and deployed on Streamlit Community Cloud.</li>
+    </ul>
+    <p class="stack">Python · Streamlit · Groq API · Git</p>
+  </article>
+</section>
+
+<section class="other" aria-labelledby="more">
+  <h2 id="more">More projects</h2>
+  <article>
+    <h3>Employee Payroll Management System</h3>
+    <p>A database project that stores employee records and calculates payroll.</p>
+    <ul>
+      <li>Covers employee details, attendance, salary components, bonuses and deductions.</li>
+      <li>Built with an ER model, table relationships, constraints and SQL queries.</li>
+    </ul>
+    <p class="stack">SQL · DBMS · ER modelling</p>
+  </article>
+  <article>
+    <h3>Student Result Management System</h3>
+    <p>A program that stores student details and exam results and works out totals, percentages and grades.</p>
+    <ul>
+      <li>Uses classes, objects, encapsulation and inheritance to organise the code.</li>
+    </ul>
+    <p class="stack">Object-oriented programming</p>
+  </article>
+</section>
+
+<section aria-labelledby="skills">
+  <h2 id="skills">Skills</h2>
+  <dl>
+    <dt>Languages</dt><dd>C, C++, Python</dd>
+    <dt>Web</dt><dd>HTML, CSS, Streamlit</dd>
+    <dt>Databases</dt><dd>SQL, database management systems</dd>
+    <dt>Core CS</dt><dd>Data structures and algorithms, object-oriented programming</dd>
+    <dt>Tools</dt><dd>Git and GitHub</dd>
+  </dl>
+</section>
+
+<section aria-labelledby="edu">
+  <h2 id="edu">Education and certifications</h2>
+  <p><strong>B.Tech, Computer Science and Engineering</strong>, Aditya University. Second year, expected graduation 2029, CGPA 7.55.</p>
+  <p>C Programming and Python Programming, both from Cisco Networking Academy.</p>
+</section>
+
+<section aria-labelledby="contact">
+  <h2 id="contact">Get in touch</h2>
+  <p>I’m interested in software development, AI, data structures and databases. Email me at <a href="mailto:mehhddiabbas17@gmail.com">mehhddiabbas17@gmail.com</a> or message me on <a href="https://linkedin.com/in/rehan-abbas-439435397">LinkedIn</a>.</p>
+</section>
+
+<footer>
+  <p>Rehan Mehhddi Abbas · B.Tech CSE, Aditya University</p>
+</footer>
+
+</main>
+</body>
+</html>
